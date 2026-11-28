@@ -3,7 +3,7 @@
 É pra mudar agora.
 Não quero escrever muito.
 
-Agora é um fluxo repeteco:
+Agora é um fluxo alterado bastante:
 
 ## Fluxo de trabalho Git local
 
